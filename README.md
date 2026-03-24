@@ -67,9 +67,6 @@ Based on these inputs, the model classifies the risk into:
 *   🟠 **Medium Risk**: Warning signs present.
 *   🔴 **High Risk**: Immediate break recommended.
 
-## 📊 Example Visualization
-*(You can add a screenshot of your charts here)*
-
 ## 🤝 Contributing
 Feel free to fork this repository and improve the model! Some ideas:
 *   Add more features like "Part-time Job" or "Commute Time".
