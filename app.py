@@ -98,3 +98,5 @@ if submit_button:
         st.warning(f"⚠️ Medium Risk: You might be pushing yourself. Try to rest more or reduce screen time.")
     else:
         st.error(f"🔥 High Risk: PLEASE TAKE A BREAK! Your burnout risk is high.")
+
+print("XYZ")
